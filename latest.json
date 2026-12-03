@@ -1,7 +1,7 @@
 {
-  "version": "0.9.8",
-  "notes": "- SnapMark is now called Redlivo. Your settings, recent files and saved signature carry over\n- New logo: an R on a dimension line. A white tile normally, a navy one in dark mode\n- New projects save as .redlivo files. Your older .snapmark projects still open as before\n- Windows: the update replaces the old SnapMark shortcuts and program with Redlivo ones",
-  "sha256": "df99f9edd133291e32594ce4ef52e76eb914bbca1a1a7974d3b4ff86163b1230",
-  "windows": "https://github.com/jstelte/snapmark-releases/releases/download/v0.9.8/Redlivo-Setup-0.9.8.exe",
+  "version": "0.9.8.1",
+  "notes": "- Fillable PDF forms: each field shows as a light blue box you can click and type in, Tab moves to the next one. Your entries are saved into the PDF's own fields",
+  "sha256": "4d899f8d16f7d019e7472570046c0b1100e6a298874e743670d45d06c1d05be7",
+  "windows": "https://github.com/jstelte/snapmark-releases/releases/download/v0.9.8.1/Redlivo-Setup-0.9.8.1.exe",
   "page": "https://github.com/jstelte/snapmark-releases/releases/latest"
 }
